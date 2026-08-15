@@ -1,14 +1,14 @@
 Packet Sniffer
 
-What is a Packet Sniffer?
+# What is a Packet Sniffer?
 
 A packet sniffer is a type of program that catches packets that travel through a network. It is used to see what is going and coming. When it comes to cybersecurity, it helps with detecting malicious traffic, investigating security breaches, troubleshooting connection failures, and analyzing how applications communicate.
 
-How Long Did This Take?
+# How Long Did This Take?
 
 It took me about three weeks to code my packet sniffer. The first week was mostly spent learning, and the next two weeks were spent coding and figuring out what tools C provides that I could use to make the packet sniffer work.
 
-What Packets Can It Capture?
+# What Packets Can It Capture?
 
 Ethernet: The header of the packet that shows the source MAC address, destination MAC address, and EtherType.
 
@@ -22,7 +22,7 @@ UDP: Protocol 17. It sends data quickly without guaranteeing that every packet a
 
 ARP: Used to find the MAC address associated with an IPv4 address on the local network. It uses requests and replies to discover that information.
 
-How to Run It
+# How to Run It
 
 To compile my program, I use Linux’s make command, which compiles the program using the commands written in my Makefile.
 
@@ -43,3 +43,17 @@ Then I run:
 ping 10.0.2.2
 
 Removing the neighbor entry forces the system to use ARP again to find the MAC address associated with 10.0.2.2, allowing the packet sniffer to capture the ARP request and reply.
+
+# Screenshots
+
+## Compiling and Running the Packet Sniffer
+
+![Compiling and packet selection menu](screenshots/make-and-menu.png)
+
+## Capturing Packets
+
+![Packets being captured](screenshots/packets-captured.png)
+
+## Generating and Capturing ICMP Traffic
+
+![Ping traffic being captured by the packet sniffer](screenshots/ping-and-packets-caught.png)
